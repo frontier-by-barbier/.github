@@ -22,6 +22,8 @@ MAMUT [credits Luis Barbier](https://github.com/ANR-MAMUT/MAMUT-routing/blob/641
 
 The banner shows a small example. Start with `−1 1 1 0 1 0 0` and shift it one place to the right for each new row. Every row has squared length four, and any two different rows have dot product zero. For larger orders, see the [projection method](https://github.com/frontier-by-barbier/frontier-circulant-matrices/blob/main/method.md) and [verification instructions](https://github.com/frontier-by-barbier/frontier-circulant-matrices).
 
+[Reproduce 18 additional matrix cases](https://github.com/frontier-by-barbier/frontier-circulant-matrices/tree/main/review-2026-12-19) from source. Our local checks exclude all matrices in 13 cases and proper matrices in five more. We welcome independent verification.
+
 For a single case, start with the [CW(182,144) preprint and Python checker](https://github.com/frontier-by-barbier/cw-182-144). For graph benchmarks, the [submission branch](https://github.com/frontier-by-barbier/HypergraphPartitioning/tree/frontier/ucsd-partitions-2026-12) contains our candidate partitions.
 
 ## Work with us
@@ -31,5 +33,3 @@ We welcome independent reruns, alternative proofs and comparisons on public data
 [Report a discrepancy](https://github.com/frontier-by-barbier/.github/issues/new?template=verification.yml) · [Propose a collaboration](https://github.com/frontier-by-barbier/.github/issues/new?template=collaboration.yml)
 
 Issues are public. Please leave out personal details, credentials and confidential data.
-
-
