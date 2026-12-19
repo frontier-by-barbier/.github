@@ -1,0 +1,28 @@
+name: Propose a joint study
+description: Suggest a benchmark comparison or an independent mathematical check.
+title: "[Collaboration] "
+body:
+  - type: markdown
+    attributes:
+      value: This report is public. Omit personal information, credentials and confidential data.
+  - type: input
+    id: field-0
+    attributes:
+      label: Research question
+      description: What specific claim or hypothesis should we test?
+    validations:
+      required: true
+  - type: textarea
+    id: field-1
+    attributes:
+      label: Public materials
+      description: Link to a paper, open dataset or proof and mention any reuse restrictions.
+    validations:
+      required: true
+  - type: textarea
+    id: field-2
+    attributes:
+      label: Study design
+      description: Describe the baseline, evaluation criteria, resource budget and proposed division of work.
+    validations:
+      required: true
