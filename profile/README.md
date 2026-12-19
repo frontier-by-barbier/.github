@@ -2,14 +2,14 @@
 
 We build algorithms for vehicle routing and study which circulant weighing matrices can exist. We publish routes, mathematical arguments and verification code so others can check the results. We use OpenAI Codex to help develop algorithms and test computations.
 
-**[Check a route](https://github.com/ANR-MAMUT/MAMUT-routing-Poryos2026/blob/main/contributions/2026-12-18-issue-7.json) · [Explore the matrix atlas](https://github.com/luixbarbier-ship-it/frontier-circulant-matrices/blob/main/atlas.csv) · [Propose a study](https://github.com/frontier-by-barbier/.github/issues/new?template=collaboration.yml)**
+**[Check a route](https://github.com/ANR-MAMUT/MAMUT-routing-Poryos2026/blob/main/contributions/2026-12-18-issue-7.json) · [Explore the matrix atlas](https://github.com/frontier-by-barbier/frontier-circulant-matrices/blob/main/atlas.csv) · [Propose a study](https://github.com/frontier-by-barbier/.github/issues/new?template=collaboration.yml)**
 
 ## Research and evidence
 
 | Project | Result | Review status |
 | :--- | :--- | :--- |
 | [MAMUT · Poryos2026](https://github.com/ANR-MAMUT/MAMUT-routing-Poryos2026/blob/main/CHANGELOG.md) | 505 improvements across five routing models, followed by 205 duration improvements across 22 base instances | Accepted by MAMUT |
-| [Circulant weighing matrices](https://github.com/luixbarbier-ship-it/frontier-circulant-matrices) | 424 nonexistence results and 7 cases with only improper solutions in the computational atlas | Preprint, external review pending |
+| [Circulant weighing matrices](https://github.com/frontier-by-barbier/frontier-circulant-matrices) | 424 nonexistence results and 7 cases with only improper solutions in the computational atlas | Preprint, external review pending |
 | [Hypergraph partitioning](https://github.com/ABKGroup/HypergraphPartitioning/pull/4) | 211 proposed improvements across 57 hypergraphs | Submitted for review |
 
 ### How to check a routing result
@@ -20,7 +20,9 @@ MAMUT [credits Luis Barbier](https://github.com/ANR-MAMUT/MAMUT-routing/blob/641
 
 ### How to check a matrix result
 
-The banner shows a small example. Start with `−1 1 1 0 1 0 0` and shift it one place to the right for each new row. Every row has squared length four, and any two different rows have dot product zero. For larger orders, see the [projection method](https://github.com/luixbarbier-ship-it/frontier-circulant-matrices/blob/main/method.md) and [verification instructions](https://github.com/luixbarbier-ship-it/frontier-circulant-matrices).
+The banner shows a small example. Start with `−1 1 1 0 1 0 0` and shift it one place to the right for each new row. Every row has squared length four, and any two different rows have dot product zero. For larger orders, see the [projection method](https://github.com/frontier-by-barbier/frontier-circulant-matrices/blob/main/method.md) and [verification instructions](https://github.com/frontier-by-barbier/frontier-circulant-matrices).
+
+For a single case, start with the [CW(182,144) preprint and Python checker](https://github.com/frontier-by-barbier/cw-182-144). For graph benchmarks, the [submission branch](https://github.com/frontier-by-barbier/HypergraphPartitioning/tree/frontier/ucsd-partitions-2026-12) contains our candidate partitions.
 
 ## Work with us
 
@@ -29,4 +31,5 @@ We welcome independent reruns, alternative proofs and comparisons on public data
 [Report a discrepancy](https://github.com/frontier-by-barbier/.github/issues/new?template=verification.yml) · [Propose a collaboration](https://github.com/frontier-by-barbier/.github/issues/new?template=collaboration.yml)
 
 Issues are public. Please leave out personal details, credentials and confidential data.
+
 
