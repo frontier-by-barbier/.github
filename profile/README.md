@@ -1,20 +1,32 @@
-# FRONTIER by Barbier
+![FRONTIER by Barbier — a vehicle route and a circulant weighing matrix](https://github.com/frontier-by-barbier/.github/raw/main/profile/frontier.svg)
 
-We study how to route vehicles and schedule work under real constraints. We use OpenAI Codex to help develop algorithms and check computational results.
+We build algorithms for vehicle routing and study which circulant weighing matrices can exist. We publish routes, mathematical arguments and verification code so others can check the results. We use OpenAI Codex to help develop algorithms and test computations.
 
-## Vehicle routing · Poryos2026
+**[Check a route](https://github.com/ANR-MAMUT/MAMUT-routing-Poryos2026/blob/main/contributions/2026-12-18-issue-7.json) · [Explore the matrix atlas](https://github.com/luixbarbier-ship-it/frontier-circulant-matrices/blob/main/atlas.csv) · [Propose a study](https://github.com/frontier-by-barbier/.github/issues/new?template=collaboration.yml)**
 
-On 18 December 2026, MAMUT [accepted 505 improvements](https://github.com/ANR-MAMUT/MAMUT-routing-Poryos2026/blob/dc03cf8ae4aaa6139ba4e0c116e32b4cdb495b22/CHANGELOG.md) to best-known solutions in the Poryos2026 collection and credited [Luis Barbier (FRONTIER)](https://github.com/ANR-MAMUT/MAMUT-routing/blob/641efbb374508ee36a4ef403959d52f020335732/AUTHORS.md#L43).
+## Research and evidence
 
-| Published records | Instances |
-| :--- | ---: |
-| [Capacitated vehicle routing](https://github.com/ANR-MAMUT/MAMUT-routing-Poryos2026/blob/dc03cf8ae4aaa6139ba4e0c116e32b4cdb495b22/contributions/2026-12-18-issue-4.json) | 55 |
-| [Four additional routing models](https://github.com/ANR-MAMUT/MAMUT-routing-Poryos2026/blob/dc03cf8ae4aaa6139ba4e0c116e32b4cdb495b22/contributions/2026-12-18-issue-5.json) | 450 |
+| Project | Result | Review status |
+| :--- | :--- | :--- |
+| [MAMUT · Poryos2026](https://github.com/ANR-MAMUT/MAMUT-routing-Poryos2026/blob/main/CHANGELOG.md) | 505 improvements across five routing models, followed by 205 duration improvements across 22 base instances | Accepted by MAMUT |
+| [Circulant weighing matrices](https://github.com/luixbarbier-ship-it/frontier-circulant-matrices) | 424 nonexistence results and 7 cases with only improper solutions in the computational atlas | Preprint, external review pending |
+| [Hypergraph partitioning](https://github.com/ABKGroup/HypergraphPartitioning/pull/4) | 211 proposed improvements across 57 hypergraphs | Submitted for review |
 
-**How to read these numbers.** The count reflects accepted improvements at that revision. Florian Rascoussier retains route authorship for 39 transferred plans. [Subsequent AIR-HGS results](https://github.com/ANR-MAMUT/MAMUT-routing-Poryos2026/pull/6) improved 51 of the recorded values.
+### How to check a routing result
+
+The first set covers [55 capacitated routing instances](https://github.com/ANR-MAMUT/MAMUT-routing-Poryos2026/blob/dc03cf8ae4aaa6139ba4e0c116e32b4cdb495b22/contributions/2026-12-18-issue-4.json) and [450 instances across four other models](https://github.com/ANR-MAMUT/MAMUT-routing-Poryos2026/blob/dc03cf8ae4aaa6139ba4e0c116e32b4cdb495b22/contributions/2026-12-18-issue-5.json). The [follow-up record](https://github.com/ANR-MAMUT/MAMUT-routing-Poryos2026/issues/7) tracks changes to the routes and their durations. Compare each plan with the baseline at its recorded revision. The two sets overlap, and [later submissions](https://github.com/ANR-MAMUT/MAMUT-routing-Poryos2026/pull/6) have improved some values.
+
+MAMUT [credits Luis Barbier](https://github.com/ANR-MAMUT/MAMUT-routing/blob/641efbb374508ee36a4ef403959d52f020335732/AUTHORS.md#L43) for the submissions. Florian Rascoussier retains authorship of 39 transferred plans in the first set. The follow-up credits Adrien Pichon for 44 reused plans.
+
+### How to check a matrix result
+
+The banner shows a small example. Start with `−1 1 1 0 1 0 0` and shift it one place to the right for each new row. Every row has squared length four, and any two different rows have dot product zero. For larger orders, see the [projection method](https://github.com/luixbarbier-ship-it/frontier-circulant-matrices/blob/main/method.md) and [verification instructions](https://github.com/luixbarbier-ship-it/frontier-circulant-matrices).
 
 ## Work with us
 
-[Report a discrepancy](https://github.com/frontier-by-barbier/.github/issues/new?title=Verification%20%7C%20) with the instance ID, benchmark revision, checker version, expected cost and observed cost.
+We welcome independent reruns, alternative proofs and comparisons on public datasets.
 
-[Propose a joint study](https://github.com/frontier-by-barbier/.github/issues/new?title=Collaboration%20%7C%20) with a research question, a public dataset and a comparison method. Issues are public. Please omit personal or confidential information.
+[Report a discrepancy](https://github.com/frontier-by-barbier/.github/issues/new?template=verification.yml) · [Propose a collaboration](https://github.com/frontier-by-barbier/.github/issues/new?template=collaboration.yml)
+
+Issues are public. Please leave out personal details, credentials and confidential data.
+
