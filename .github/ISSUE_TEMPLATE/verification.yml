@@ -1,0 +1,28 @@
+name: Verify a result
+description: Report a discrepancy or an independent reproduction.
+title: "[Verification] "
+body:
+  - type: markdown
+    attributes:
+      value: This report is public. Omit personal information, credentials and confidential data.
+  - type: input
+    id: field-0
+    attributes:
+      label: Result and revision
+      description: Link to the exact commit and give the instance ID or matrix parameters.
+    validations:
+      required: true
+  - type: textarea
+    id: field-1
+    attributes:
+      label: Reproduction steps
+      description: Include the command, checker version, public inputs and any random seed.
+    validations:
+      required: true
+  - type: textarea
+    id: field-2
+    attributes:
+      label: Expected and observed results
+      description: Compare the outputs, units and tolerance. Include the first discrepancy if applicable.
+    validations:
+      required: true
