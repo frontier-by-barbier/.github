@@ -4,11 +4,17 @@ We build algorithms for vehicle routing and study which circulant weighing matri
 
 **[Check a route](https://github.com/ANR-MAMUT/MAMUT-routing-Poryos2026/blob/main/contributions/2026-12-18-issue-7.json) · [Explore the matrix atlas](https://github.com/frontier-by-barbier/frontier-circulant-matrices/blob/main/atlas.csv) · [Propose a study](https://github.com/frontier-by-barbier/.github/issues/new?template=collaboration.yml)**
 
+## For dispatch and planning teams
+
+Can a delivery be on time under one clock and late under another? On a modified Solomon R111 route, the same stop receives arrival times of 197.7 and 198.027 (rounded for display) against a deadline of 198. [Reproduce the comparison](https://github.com/frontier-by-barbier/.github/tree/main/pilot-tests#travel-time-at-a-delivery-deadline).
+
+We’re looking for a planning team to check one rule on a public or synthetic route. Pick a deadline and tell us how your system rounds travel times. We can compare the first stop where the two verdicts disagree. [Propose a public test](https://github.com/frontier-by-barbier/.github/issues/new?template=collaboration.yml) or [contact Luis](https://ai.lounge.ai/@luisbarbier). Please keep customer and fleet data out of public issues.
+
 ## Research and evidence
 
 | Project | Result | Review status |
 | :--- | :--- | :--- |
-| [MAMUT · Poryos2026](https://github.com/ANR-MAMUT/MAMUT-routing-Poryos2026/blob/main/CHANGELOG.md) | 505 improvements across five routing models, followed by 205 duration improvements across 22 base instances | Accepted by MAMUT |
+| [MAMUT · Poryos2026](https://github.com/ANR-MAMUT/MAMUT-routing-Poryos2026/blob/main/CHANGELOG.md) | 505 improvements across five routing models, followed by 205 duration improvements across 22 base instances on overlapping targets | Accepted by MAMUT |
 | [Circulant weighing matrices](https://github.com/frontier-by-barbier/frontier-circulant-matrices) | 424 nonexistence results and 7 cases with only improper solutions in the computational atlas | Preprint, external review pending |
 | [Hypergraph partitioning](https://github.com/ABKGroup/HypergraphPartitioning/pull/4) | 211 proposed improvements across 57 hypergraphs | Submitted for review |
 
