@@ -6,6 +6,8 @@ We build algorithms for vehicle routing and study which circulant weighing matri
 
 ## For dispatch and planning teams
 
+[**Try Route Check in your browser**](https://huggingface.co/spaces/Luix23/route-check) · Change a deadline, remove a stop or overload a van. Compare both clocks in a CSV file. The demo uses a synthetic example and needs no customer data.
+
 Can a delivery be on time under one clock and late under another? On a modified Solomon R111 route, the same stop receives arrival times of 197.7 and 198.027 (rounded for display) against a deadline of 198. [Reproduce the comparison](https://github.com/frontier-by-barbier/.github/tree/main/pilot-tests#travel-time-at-a-delivery-deadline).
 
 We’re looking for a planning team to check one rule on a public or synthetic route. Pick a deadline and tell us how your system rounds travel times. We can compare the first stop where the two verdicts disagree. [Propose a public test](https://github.com/frontier-by-barbier/.github/issues/new?template=collaboration.yml) or [contact Luis](https://ai.lounge.ai/@luisbarbier). Please keep customer and fleet data out of public issues.
@@ -30,7 +32,7 @@ The banner shows a small example. Start with `−1 1 1 0 1 0 0` and shift it one
 
 [Reproduce 18 additional matrix cases](https://github.com/frontier-by-barbier/frontier-circulant-matrices/tree/main/review-2026-12-19) from source. Our local checks exclude all matrices in 13 cases and proper matrices in five more. We welcome independent verification.
 
-For a single case, start with the [CW(182,144) preprint and Python checker](https://github.com/frontier-by-barbier/cw-182-144). For graph benchmarks, the [submission branch](https://github.com/frontier-by-barbier/HypergraphPartitioning/tree/frontier/ucsd-partitions-2026-12) contains our candidate partitions.
+For a single case, start with the [CW(182,144) preprint and Python checker](https://github.com/frontier-by-barbier/cw-182-144). [Luis Barbier’s ORCID record](https://orcid.org/0009-0008-0274-1108) lists the preprint. For graph benchmarks, the [submission branch](https://github.com/frontier-by-barbier/HypergraphPartitioning/tree/frontier/ucsd-partitions-2026-12) contains our candidate partitions.
 
 ## Work with us
 
