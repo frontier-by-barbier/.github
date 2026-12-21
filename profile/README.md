@@ -6,6 +6,8 @@ We build algorithms for vehicle routing and study which circulant weighing matri
 
 ## For dispatch and planning teams
 
+[**Explore FRONTIER Routing Lab**](https://huggingface.co/spaces/Luix23/frontier-routing-lab) · Compare five plans for 100 to 1,000 stops. Keep each driver's customers fixed or allow reassignment. Export the plans and check the totals with a separate Python script.
+
 [**Try Route Check in your browser**](https://huggingface.co/spaces/Luix23/route-check) · Change a deadline, remove a stop or overload a van. Compare both clocks in a CSV file. The demo uses a synthetic example and needs no customer data.
 
 Can a delivery be on time under one clock and late under another? On a modified Solomon R111 route, the same stop receives arrival times of 197.7 and 198.027 (rounded for display) against a deadline of 198. [Reproduce the comparison](https://github.com/frontier-by-barbier/.github/tree/main/pilot-tests#travel-time-at-a-delivery-deadline).
